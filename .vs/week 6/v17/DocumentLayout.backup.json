@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\np05c\\source\\repos\\week 6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\tourbookingstransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:tourbookingstransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\tourbookings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:tourbookings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\linqaggregation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:linqaggregation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\linqtasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:linqtasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\numbersprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:numbersprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|c:\\users\\np05c\\source\\repos\\week 6\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87DAE6F2-83FF-4895-9780-5F718748FC30}|week 6.csproj|solutionrelative:discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TourBookingsTransform.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\TourBookingsTransform.cs",
+              "RelativeDocumentMoniker": "TourBookingsTransform.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\TourBookingsTransform.cs*",
+              "RelativeToolTip": "TourBookingsTransform.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:49:18.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TourBookings.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\TourBookings.cs",
+              "RelativeDocumentMoniker": "TourBookings.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\TourBookings.cs",
+              "RelativeToolTip": "TourBookings.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:45:51.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LinqAggregation.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\LinqAggregation.cs",
+              "RelativeDocumentMoniker": "LinqAggregation.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\LinqAggregation.cs",
+              "RelativeToolTip": "LinqAggregation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:43:31.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LinqTasks.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\LinqTasks.cs",
+              "RelativeDocumentMoniker": "LinqTasks.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\LinqTasks.cs",
+              "RelativeToolTip": "LinqTasks.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:41:50.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NumbersProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\NumbersProcessor.cs",
+              "RelativeDocumentMoniker": "NumbersProcessor.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\NumbersProcessor.cs",
+              "RelativeToolTip": "NumbersProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:40:13.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Discount.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\Discount.cs",
+              "RelativeDocumentMoniker": "Discount.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\Discount.cs",
+              "RelativeToolTip": "Discount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:15:51.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\np05c\\source\\repos\\week 6\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\np05c\\source\\repos\\week 6\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:34:58.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

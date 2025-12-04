@@ -1,0 +1,14 @@
+C:\Users\np05c\source\repos\week 6\bin\Debug\net9.0\week 6.exe
+C:\Users\np05c\source\repos\week 6\bin\Debug\net9.0\week 6.deps.json
+C:\Users\np05c\source\repos\week 6\bin\Debug\net9.0\week 6.runtimeconfig.json
+C:\Users\np05c\source\repos\week 6\bin\Debug\net9.0\week 6.dll
+C:\Users\np05c\source\repos\week 6\bin\Debug\net9.0\week 6.pdb
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.AssemblyInfoInputs.cache
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.AssemblyInfo.cs
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.csproj.CoreCompileInputs.cache
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.dll
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\refint\week 6.dll
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.pdb
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\week 6.genruntimeconfig.cache
+C:\Users\np05c\source\repos\week 6\obj\Debug\net9.0\ref\week 6.dll
